@@ -38,6 +38,27 @@ window.CATEGORIAS = [
 
 window.PRODUTOS = [
   {
+    "nome": "Tablet VAIO TL10 8GB 128GB com teclado magnético, tela 10,4\" 2K, 4G e Wi-Fi",
+    "slug": "tablet-vaio-tl10-com-teclado",
+    "chamada": "Tablet com teclado que vira notebook",
+    "descricao": "Tablet VAIO TL10 com teclado magnético de conexão inteligente. Tela de 10,4\" com resolução 2K (1200 x 2000), processador octa-core, 8GB de RAM e 128GB de armazenamento (expansível até 1TB com micro-SD). Bateria de 7000mAh, 4G e Wi-Fi dual band, GPS, câmera traseira de 8MP e selfie de 5MP, Android 13. De R$1.899 por R$1.469,59 em 10x R$146,96 sem juros no Mercado Livre.",
+    "preco": "1.469,59",
+    "vendidos": 50000,
+    "nota": 4.8,
+    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_655070-MLA121376137497_112026-F.webp",
+    "fotos": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_655070-MLA121376137497_112026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_629666-MLA112801174543_062026-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_873868-MLA111714342792_062026-F.webp"
+    ],
+    "link": "https://meli.la/1QWkvnX",
+    "selo": "22% OFF",
+    "categoria": "tecnologia",
+    "loja": "ml",
+    "itemId": "MLB23612880",
+    "novo": true
+  },
+  {
     "nome": "Jogo de panelas Brinox Ceramic Life Smart Plus Vanilla 8 peças",
     "slug": "jogo-de-panelas-brinox-8-pecas",
     "chamada": "Black Friday: 56% OFF no jogo de panelas que nada gruda",
