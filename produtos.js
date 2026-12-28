@@ -1,6 +1,6 @@
 window.PRECOS_CONFERIDOS_EM = "19/11/2026";
 // Produtos do site achadosuteisporai.com.br
-// - categoria: "verao" | "cozinha" | "organizacao" | "tecnologia" | "casa" | "pet" (a ordem de CATEGORIAS é a ordem das seções do site)
+// - categoria: "treino" | "verao" | "cozinha" | "organizacao" | "tecnologia" | "casa" | "pet" (a ordem de CATEGORIAS é a ordem das seções do site)
 // - destaque: true no produto que aparece grande no topo quando o rodízio (DESTAQUES) estiver vazio
 // - aPartir: true quando o produto tem variações com preços diferentes (mostra "a partir de")
 // - fotos: fotos do anúncio (a 1ª grande no card, as outras em miniatura; troca ao passar o mouse/tocar)
@@ -26,7 +26,11 @@ window.DESTAQUES = [
   "23199020709"  // 30/11 Cozedor de ovos (+60 mil)
 ];
 
+// Destaque fixo: passa na frente do rodízio até a data "ate" (inclusive, horário de Brasília)
+window.DESTAQUE_FIXO = { itemId: "18699254225", ate: "2027-01-10" };
+
 window.CATEGORIAS = [
+  { id: "treino",      nome: "Treino e suplementos", icone: "💪" },
   { id: "verao",       nome: "Verão e praia",  icone: "☀️" },
   { id: "cozinha",     nome: "Cozinha",        icone: "🍳" },
   { id: "organizacao", nome: "Organização",    icone: "🗂️" },
@@ -37,6 +41,27 @@ window.CATEGORIAS = [
 ];
 
 window.PRODUTOS = [
+  {
+    "nome": "Creatina monohidratada Dark Lab 300g",
+    "slug": "creatina-dark-lab-300g",
+    "chamada": "Creatina por R$ 0,40 a dose de 3 g",
+    "descricao": "Pote de 300g de creatina monohidratada, vendido pela loja oficial da Dark Lab na Shopee: rende 100 doses de 3 g. De R$74,90 por R$39,90 (preço visto em 28/12/2026), com frete grátis usando cupom. Suplemento alimentar para adultos: não é medicamento e não é indicado para gestantes, lactantes e crianças. Pode conter amendoim, leite, soja e ovo.",
+    "preco": "39,90",
+    "vendidos": 100000,
+    "nota": 4.9,
+    "img": "https://down-br.img.susercontent.com/file/br-11134207-820l8-ms0du9lcw8p1d3",
+    "fotos": [
+      "https://down-br.img.susercontent.com/file/br-11134207-820l8-ms0du9lcw8p1d3",
+      "https://down-br.img.susercontent.com/file/br-11134207-820mb-ms48e01aj30k4a",
+      "https://down-br.img.susercontent.com/file/br-11134207-820lz-ms2tbwce2hon4b"
+    ],
+    "link": "https://s.shopee.com.br/8fV48mJfEn",
+    "selo": "+100 mil vendidos",
+    "categoria": "treino",
+    "shopId": "1242044379",
+    "itemId": "18699254225",
+    "novo": true
+  },
   {
     "nome": "Tablet VAIO TL10 8GB 128GB com teclado magnético, tela 10,4\" 2K, 4G e Wi-Fi",
     "slug": "tablet-vaio-tl10-com-teclado",

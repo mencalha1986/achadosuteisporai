@@ -427,7 +427,10 @@
   const R = (window.DESTAQUES || []).filter(id => P.some(p => p.itemId === id));
   const semana = Math.floor((Date.now() - Date.UTC(2026, 9, 19, 3)) / (7 * 864e5));
   const daSemana = R.length ? P.find(p => p.itemId === R[((semana % R.length) + R.length) % R.length]) : null;
-  const d = (pid && P.find(p => p.itemId === pid)) || daSemana || P.find(p => p.destaque);
+  // destaque fixo (campanha) vale até o fim do dia "ate"; depois o rodízio volta sozinho
+  const F = window.DESTAQUE_FIXO;
+  const fixo = F && Date.now() <= Date.parse(F.ate + 'T23:59:59-03:00') ? P.find(p => p.itemId === F.itemId) : null;
+  const d = (pid && P.find(p => p.itemId === pid)) || fixo || daSemana || P.find(p => p.destaque);
   const veio = !!(pid && d && d.itemId === pid);
   if (d) $('destaque').innerHTML = `
     <a class="feat" href="${esc(d.link)}" target="_blank" rel="noopener sponsored">
