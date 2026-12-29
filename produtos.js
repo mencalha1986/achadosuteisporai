@@ -44,6 +44,134 @@ window.CATEGORIAS = [
 
 window.PRODUTOS = [
   {
+    "nome": "Kit 4 camisetas dry fit masculinas Sandrini",
+    "slug": "kit-4-camisetas-dry-fit-sandrini",
+    "chamada": "4 camisetas de treino por R$ 17,50 cada",
+    "descricao": "Kit com 4 camisetas dry fit masculinas da Sandrini, leves e respiráveis, para academia, corrida e caminhada. São várias opções de cores no anúncio: escolha a combinação e confira a guia de tamanhos antes de comprar.",
+    "preco": "69,99",
+    "vendidos": 250000,
+    "nota": 4.6,
+    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_774830-MLB122193134687_112026-F-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
+    "fotos": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_774830-MLB122193134687_112026-F-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_766407-MLB100572476174_122025-F-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_685155-MLB112461650640_062026-F-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp"
+    ],
+    "link": "https://meli.la/11k9e4Y",
+    "selo": "+250 mil vendidos",
+    "categoria": "treino",
+    "loja": "ml",
+    "itemId": "MLB4592320910",
+    "novo": true
+  },
+  {
+    "nome": "Whey protein concentrado Dark Lab 1 kg, cookies & cream",
+    "slug": "whey-protein-dark-lab-1kg",
+    "chamada": "Whey de 1 kg da loja oficial Dark Lab",
+    "descricao": "Whey protein concentrado de 1 kg, vendido pela loja oficial da Dark Lab: 32 g de proteína por porção de 50 g, segundo a embalagem. Sabor cookies & cream; há outros sabores no anúncio. Suplemento alimentar para maiores de 18 anos, não é medicamento.",
+    "preco": "136,90",
+    "vendidos": 250000,
+    "nota": 4.9,
+    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_787532-MLA99872063625_112025-F.webp",
+    "fotos": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_787532-MLA99872063625_112025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_647039-MLA90176247724_082025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_674801-MLU78663800706_092024-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_973839-MLU78663868640_092024-F.webp"
+    ],
+    "link": "https://meli.la/2YdZAen",
+    "selo": "+250 mil vendidos",
+    "categoria": "treino",
+    "loja": "ml",
+    "itemId": "MLB40183187",
+    "novo": true
+  },
+  {
+    "nome": "Conjunto fitness legging e cropped em suplex",
+    "slug": "conjunto-fitness-legging-e-cropped",
+    "chamada": "Look de treino completo por menos de R$ 80",
+    "descricao": "Conjunto feminino da Modella com calça legging de cintura alta e cropped, em suplex. Serve para academia, yoga, pilates e caminhada. Escolha a cor e o tamanho no anúncio.",
+    "preco": "77,90",
+    "vendidos": 100000,
+    "nota": 4.8,
+    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_848206-MLB113663661345_062026-F-conjunto-blackout-zero-transparencia-legging-e-cropped-suple.webp",
+    "fotos": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_848206-MLB113663661345_062026-F-conjunto-blackout-zero-transparencia-legging-e-cropped-suple.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_737594-MLB113509730507_062026-F-conjunto-blackout-zero-transparencia-legging-e-cropped-suple.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_602216-MLB113511599703_062026-F-conjunto-blackout-zero-transparencia-legging-e-cropped-suple.webp"
+    ],
+    "link": "https://meli.la/1w2MEiT",
+    "selo": "+100 mil vendidos",
+    "categoria": "treino",
+    "loja": "ml",
+    "itemId": "MLBU1676085699",
+    "novo": true
+  },
+  {
+    "nome": "Short fitness feminino Selene em poliamida",
+    "slug": "short-fitness-feminino-selene",
+    "chamada": "O short de academia com nota 4,9",
+    "descricao": "Short feminino Selene em poliamida, com cós alto canelado e proposta de zero transparência, segundo o anúncio. Para academia, corrida e dia a dia. Escolha a cor e o tamanho no anúncio.",
+    "preco": "44,90",
+    "vendidos": 100000,
+    "nota": 4.9,
+    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_739146-MLB115248687762_082026-F-short-academia-feminino-poliamida-selene-zero-transparencia.webp",
+    "fotos": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_739146-MLB115248687762_082026-F-short-academia-feminino-poliamida-selene-zero-transparencia.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_890686-MLB90278259500_082025-F-short-academia-feminino-poliamida-selene-zero-transparencia.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_625635-MLB90278229874_082025-F-short-academia-feminino-poliamida-selene-zero-transparencia.webp"
+    ],
+    "link": "https://meli.la/2f9Qo6Y",
+    "selo": "+100 mil vendidos",
+    "categoria": "treino",
+    "loja": "ml",
+    "itemId": "MLBU2503023395",
+    "novo": true
+  },
+  {
+    "nome": "Kit halteres ajustáveis 3 em 1, até 20 kg",
+    "slug": "kit-halteres-ajustaveis-3-em-1-20kg",
+    "chamada": "Academia em casa num kit só",
+    "descricao": "Kit de halteres com peso ajustável até 20 kg: você tira e põe as anilhas conforme o treino, e a barra de ligação transforma os dois halteres em uma barra longa. Vendido pela Ahead Sports.",
+    "preco": "289,90",
+    "vendidos": 1000,
+    "nota": 4.9,
+    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_736304-MLA84850918113_052025-F.webp",
+    "fotos": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_736304-MLA84850918113_052025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_839156-MLA95664062885_102025-F.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_864696-MLA84850898159_052025-F.webp"
+    ],
+    "link": "https://meli.la/1fSxTj9",
+    "selo": "+1.000 vendidos",
+    "categoria": "treino",
+    "loja": "ml",
+    "itemId": "MLB29448500",
+    "novo": true
+  },
+  {
+    "nome": "Kit 3 super bands para treino e pilates",
+    "slug": "kit-3-super-bands-treino",
+    "chamada": "3 elásticos para treinar em qualquer lugar",
+    "descricao": "Kit com 3 faixas elásticas de resistências diferentes (leve, média e forte), para musculação, alongamento, yoga e pilates. Preço de oferta relâmpago visto em 28/12/2026: confira o valor no anúncio.",
+    "preco": "39,99",
+    "vendidos": 5000,
+    "nota": 4.9,
+    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_845272-MLB97814899134_112025-F-kit-3-super-band-elastico-treino-fitness-exercicios-pilates.webp",
+    "fotos": [
+      "https://http2.mlstatic.com/D_NQ_NP_2X_845272-MLB97814899134_112025-F-kit-3-super-band-elastico-treino-fitness-exercicios-pilates.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_887418-MLB123098283815_122026-F-kit-3-super-band-elastico-treino-fitness-exercicios-pilates.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_699743-MLB102331167705_122025-F-kit-3-super-band-elastico-treino-fitness-exercicios-pilates.webp",
+      "https://http2.mlstatic.com/D_NQ_NP_2X_880748-MLB102331167829_122025-F-kit-3-super-band-elastico-treino-fitness-exercicios-pilates.webp"
+    ],
+    "link": "https://meli.la/2QMPP8N",
+    "selo": "+5 mil vendidos",
+    "categoria": "treino",
+    "loja": "ml",
+    "itemId": "MLBU3457270270",
+    "novo": true
+  },
+  {
     "nome": "Mini ventilador de mão portátil recarregável USB",
     "slug": "mini-ventilador-portatil",
     "chamada": "Vento na hora do calor, onde você estiver",
