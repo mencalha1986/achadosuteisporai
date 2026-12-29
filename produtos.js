@@ -678,19 +678,14 @@ window.PRODUTOS = [
     "preco": "78,90",
     "vendidos": 5000,
     "nota": 4.8,
-    "img": "https://http2.mlstatic.com/D_NQ_NP_2X_610437-MLA108659991887_032026-F.webp",
-    "fotos": [
-      "https://http2.mlstatic.com/D_NQ_NP_2X_610437-MLA108659991887_032026-F.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_884030-MLA108660768021_032026-F.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_704495-MLA118468573447_092026-F.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_636858-MLA116907177242_092026-F.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_912616-MLA116907206954_092026-F.webp"
-    ],
+    "img": "img/logo.png",
+    "fotos": [],
     "link": "https://meli.la/1yHboD5",
     "selo": "+5 mil vendidos",
     "categoria": "tecnologia",
     "loja": "ml",
-    "itemId": "MLB66602339"
+    "itemId": "MLB66602339",
+    "esgotado": true
   },
   {
     "nome": "Fita de LED 10 metros direto na tomada, 120 LEDs por metro",
@@ -815,10 +810,7 @@ window.PRODUTOS = [
     "img": "https://http2.mlstatic.com/D_NQ_NP_2X_955674-MLB117337708148_102026-F-copo-termico-tampa-abridor-cerveja-caixa-som-bluetooth-473ml.webp",
     "fotos": [
       "https://http2.mlstatic.com/D_NQ_NP_2X_955674-MLB117337708148_102026-F-copo-termico-tampa-abridor-cerveja-caixa-som-bluetooth-473ml.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_660072-MLB117151308901_092026-F-copo-termico-tampa-abridor-cerveja-caixa-som-bluetooth-473ml.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_626727-MLB117152729633_092026-F-copo-termico-tampa-abridor-cerveja-caixa-som-bluetooth-473ml.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_786072-MLB115700354134_092026-F-copo-termico-tampa-abridor-cerveja-caixa-som-bluetooth-473ml.webp",
-      "https://http2.mlstatic.com/D_NQ_NP_2X_720955-MLB115700354414_092026-F-copo-termico-tampa-abridor-cerveja-caixa-som-bluetooth-473ml.webp"
+      "https://http2.mlstatic.com/D_NQ_NP_2X_660072-MLB117151308901_092026-F-copo-termico-tampa-abridor-cerveja-caixa-som-bluetooth-473ml.webp"
     ],
     "link": "https://meli.la/2Vj526g",
     "selo": "+1 mil vendidos",
