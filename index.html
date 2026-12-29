@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Achados Úteis Por Aí | Achados úteis e baratos</title>
-<meta name="description" content="Achados úteis garimpados a dedo: cozinha, organização, tecnologia, verão, casa e pet. Produtos bem avaliados e baratos, com compra direto na Shopee e no Mercado Livre.">
+<meta name="description" content="Achados úteis garimpados a dedo: treino, verão, volta às aulas, cozinha, casa, organização, beleza, tecnologia e pet. Produtos bem avaliados e baratos, com compra direto na Shopee e no Mercado Livre.">
 <link rel="icon" href="img/logo.png">
 <meta property="og:title" content="Achados Úteis Por Aí">
 <meta property="og:description" content="Achados úteis garimpados a dedo, bem avaliados e baratos.">
@@ -111,7 +111,8 @@
 
   /* ---------- categorias (atalhos) ---------- */
   .cats{position:relative;margin-top:-50px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-  @media (min-width:700px){.cats{grid-template-columns:repeat(7,minmax(0,1fr));gap:14px}}
+  @media (min-width:700px){.cats{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}}
+  @media (min-width:1000px){.cats{grid-template-columns:repeat(9,minmax(0,1fr))}}
   .cat-tile{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;text-decoration:none;background:var(--card);border-radius:var(--r-md);padding:14px 6px 12px;box-shadow:var(--shadow-md);transition:transform .15s,box-shadow .15s}
   .cat-tile:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(16,40,46,.16)}
   .cat-tile .e{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--teal-50);font-size:24px}
@@ -304,7 +305,7 @@
       <label class="big-search" id="caixa-busca">
         <span class="sr-only">Buscar produto</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="busca" type="search" placeholder="Viu no vídeo? Busque: copo, balança, pet..." autocomplete="off" enterkeyhint="search">
+        <input id="busca" type="search" placeholder="Viu no vídeo? Busque: ventilador, mochila, pet..." autocomplete="off" enterkeyhint="search">
         <button type="button" id="limpar-busca" aria-label="Limpar busca"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       </label>
       <ul class="pills">
@@ -423,9 +424,9 @@
 
   // ---------- destaque (ou o produto que a pessoa veio ver: ?p=itemId) ----------
   const pid = qs.get('p');
-  // rodízio semanal: semana 0 começa na segunda 19/10/2026, 00h de Brasília (03h UTC)
+  // rodízio semanal: semana 0 começa na segunda 28/12/2026, 00h de Brasília (03h UTC)
   const R = (window.DESTAQUES || []).filter(id => P.some(p => p.itemId === id));
-  const semana = Math.floor((Date.now() - Date.UTC(2026, 9, 19, 3)) / (7 * 864e5));
+  const semana = Math.floor((Date.now() - Date.UTC(2026, 11, 28, 3)) / (7 * 864e5));
   const daSemana = R.length ? P.find(p => p.itemId === R[((semana % R.length) + R.length) % R.length]) : null;
   // destaque fixo (campanha) vale até o fim do dia "ate"; depois o rodízio volta sozinho
   const F = window.DESTAQUE_FIXO;
